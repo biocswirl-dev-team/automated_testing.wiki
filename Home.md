@@ -1,0 +1,1 @@
+Welcome to the BiocSwirl Dev Setup Docs. Here we will list onboarding resources and go over some other practices that will be useful in your time as a contributor. 
